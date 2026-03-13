@@ -1,2 +1,4 @@
 # soc-learning
-My soc analyst and cybersecurity learning projects 
+This respository contains my cybersecurity and soc analyst practice projects. 
+Author: Aditya Saxena
+Goal: Become a soc anlyst and learn AI\ML. 
